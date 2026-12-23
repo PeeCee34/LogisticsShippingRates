@@ -1,19 +1,23 @@
-Please consider the below factors while contributing
+# Logistics Shipping Rates
 
-Code Style:
-Maintain a consistent code style for readability.
+A Python command-line calculator that computes shipping cost from package weight and a per-kilogram rate.
 
-Documentation:
-Ensure well-documented code for effective collaboration.
+## How to run:
+```bash
+python3 Shipping_Cost_Calculator.py
+```
+Enter the package weight in kilograms and the shipping rate per kilogram. The tool prints the total cost in USD.
 
-Testing:
-Thoroughly test your changes before submitting a pull request.
+## Example:
+- Weight: 2.5 kg
+- Rate: 4 USD per kg
+- Output: Shipping Cost: 10.0 USD
 
-Issue Tracker:
-Check the Issue Tracker for tasks.
+## Skills shown:
+- Python input handling and arithmetic
+- Formatted console output
 
-Code Review:
-All contributions undergo a code review process.
-
-Licensing:
-Contributions are licensed.
+## Planned improvements:
+- Input validation for non-numeric and negative values
+- Currency rounding to two decimals
+- Tiered rates by weight band and destination
